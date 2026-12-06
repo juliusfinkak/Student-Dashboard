@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header Section -->
+    <header class="dashboard-header">
+      <h1>Student Dashboard</h1>
+      <p class="subtitle">Manage and explore student records</p>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-wrapper">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-input"
+        placeholder="Search students by name..."
+        autocomplete="off"
+      >
+      <span class="search-icon">&#128269;</span>
+    </div>
+
+    <!-- Student List Section -->
+    <section class="students-section">
+      <h2>Students</h2>
+      <div id="studentsContainer" class="students-grid">
+        <!-- Student cards will be rendered here by JavaScript -->
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <p>&#128533; No students found.</p>
+      </div>
+    </section>
+
+    <!-- Student Details Section -->
+    <section id="detailsSection" class="details-section hidden">
+      <div class="details-card">
+        <button id="closeDetails" class="close-btn" aria-label="Close details">&times;</button>
+        <div class="details-content">
+          <div class="details-avatar" id="detailsAvatar"></div>
+          <div class="details-info">
+            <h3 id="detailsName"></h3>
+            <p class="details-grade" id="detailsGrade"></p>
+            <div class="details-meta">
+              <div class="meta-item">
+                <span class="meta-label">Age</span>
+                <span class="meta-value" id="detailsAge"></span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Student ID</span>
+                <span class="meta-value" id="detailsId"></span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Email</span>
+                <span class="meta-value" id="detailsEmail"></span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Major</span>
+                <span class="meta-value" id="detailsMajor"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
